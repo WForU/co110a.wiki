@@ -73,7 +73,7 @@ CHIP Or8Way {
     Or(a=outa, b=outb, out=out);
 }
 ```
-
+![](https://github.com/WForU/co110a/blob/master/or8way.jpeg)
 
 <h1>OR16 GATE</h1>
 
@@ -146,7 +146,7 @@ CHIP Mux4Way16 {
     Mux16(a=out1, b=out2, sel=sel[1], out=out);
 }
 ```
-
+![](https://github.com/WForU/co110a/blob/master/mux4way16.jpeg)
 
 <h1>MUX8WAY16 GATE</h1>
 
@@ -183,6 +183,7 @@ CHIP DMux4Way {
     DMux(in=DmuxIn2,sel=sel[0],a=c,b=d);
 }
 ```
+https://github.com/WForU/co110a/blob/master/dmux4way.jpeg
 
 <h1>DMUX8WAY GATE</h1>
 
