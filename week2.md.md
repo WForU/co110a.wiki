@@ -104,8 +104,8 @@ CHIP Or16 {
 ```
 
 <h1>MUX16 GATE</h1>
-```
 
+```
 CHIP Or16 {
     IN a[16], b[16];
     OUT out[16];
@@ -131,6 +131,7 @@ CHIP Or16 {
 }
 ```
 
+
 <h1>MUX4WAY16 GATE</h1>
 
 ```
@@ -145,6 +146,7 @@ CHIP Mux4Way16 {
     Mux16(a=out1, b=out2, sel=sel[1], out=out);
 }
 ```
+
 
 <h1>MUX8WAY16 GATE</h1>
 
