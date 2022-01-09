@@ -8,3 +8,4 @@ CHIP Not {
     // Put your code here:
     Nand(a=in, b=in, out=out);
 }
+![](https://github.com/WForU/co110a/blob/master/Nandgate.png)
