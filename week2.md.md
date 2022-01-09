@@ -183,6 +183,7 @@ CHIP DMux4Way {
     DMux(in=DmuxIn2,sel=sel[0],a=c,b=d);
 }
 ```
+
 https://github.com/WForU/co110a/blob/master/dmux4way.jpeg
 
 <h1>DMUX8WAY GATE</h1>
