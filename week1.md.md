@@ -21,6 +21,7 @@ CHIP And {
    Nand(a=a, b=b, out=AnandB);
    Not(in=AnandB, out=out);
 }
+
 ![](https://github.com/WForU/co110a/blob/master/nand-gate.png)
 
 <h1>OR GATE</h1>
