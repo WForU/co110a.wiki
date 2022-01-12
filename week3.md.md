@@ -1,4 +1,5 @@
 <h1>ADD16</h1>
+
 ```
 
 CHIP Add16 {
@@ -28,6 +29,7 @@ CHIP Add16 {
 ```
 
 <h1>FULL ADDER</h1>
+
 ```
 
 CHIP FullAdder {
@@ -45,6 +47,7 @@ CHIP FullAdder {
 ```
 
 <h1>HAL ADDER</h1>
+
 ```
 
 CHIP HalfAdder {
@@ -61,6 +64,7 @@ CHIP HalfAdder {
 ```
 
 <h1> INC16</h1>
+
 ```
 
 CHIP Inc16 {
