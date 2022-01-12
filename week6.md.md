@@ -19,9 +19,7 @@ CHIP RAM512 {
     Mux8Way16(a=outa, b=outb, c=outc, d=outd, e=oute, f=outf, g=outg, h=outh, sel=address[6..8], out=out);
 }
 
-
 ![](https://github.com/WForU/co110a/blob/master/pictures/ram512.jpg)
-
 ```
 
 <h1>RAM 4K</h1>
