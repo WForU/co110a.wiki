@@ -19,6 +19,9 @@ CHIP RAM512 {
     Mux8Way16(a=outa, b=outb, c=outc, d=outd, e=oute, f=outf, g=outg, h=outh, sel=address[6..8], out=out);
 }
 
+
+![](https://github.com/WForU/co110a/blob/master/pictures/ram512.jpg)
+
 ```
 
 <h1>RAM 4K</h1>
@@ -41,6 +44,10 @@ CHIP RAM4K {
     RAM512(in=in, load=loadh, address=address[0..8], out=outh);
     Mux8Way16(a=outa, b=outb, c=outc, d=outd, e=oute, f=outf, g=outg, h=outh, sel=address[9..11], out=out);
 }
+
+
+![](https://github.com/WForU/co110a/blob/master/pictures/ram4k.jpg)
+
 
 ```
 
