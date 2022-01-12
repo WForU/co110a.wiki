@@ -7,5 +7,5 @@
 * # [week7](week7.md)
 * # [week8](week8.md)
 * # [week9](week9.md)
-* # [平時考](平時考.md)
+* # [平時小作業](平時小作業.md)
 
