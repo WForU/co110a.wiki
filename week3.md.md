@@ -48,7 +48,7 @@ CHIP FullAdder {
 ```
 ![](https://github.com/WForU/co110a/blob/master/pictures/Full%20adder.svg.png)
 
-<h1>HAL ADDER</h1>
+<h1>HALF ADDER</h1>
 
 ```
 
