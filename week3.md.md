@@ -28,6 +28,7 @@ CHIP Add16 {
 
 ```
 
+
 <h1>FULL ADDER</h1>
 
 ```
@@ -45,6 +46,7 @@ CHIP FullAdder {
 }
 
 ```
+![](https://github.com/WForU/co110a/blob/master/pictures/Full%20adder.svg.png)
 
 <h1>HAL ADDER</h1>
 
@@ -92,3 +94,4 @@ CHIP Inc16 {
 }
 
 ```
+![](https://github.com/WForU/co110a/blob/master/pictures/Half_Adder.jpg)
