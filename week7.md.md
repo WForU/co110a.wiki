@@ -33,7 +33,7 @@
 	0;JMP 
 
 ```
-![](https://github.com/WForU/co110a/blob/master/pictures/fill.png)
+
 ![](https://github.com/WForU/co110a/blob/master/pictures/filll.png)
 
 <h1>MULTI</h1>
